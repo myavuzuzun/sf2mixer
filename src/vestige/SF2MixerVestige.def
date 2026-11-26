@@ -1,0 +1,4 @@
+LIBRARY sf2mixer
+EXPORTS
+    VSTPluginMain
+    main=VSTPluginMain
